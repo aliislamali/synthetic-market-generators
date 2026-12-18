@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+threadpoolctl
+matplotlib
+torch
+pytest
+arch

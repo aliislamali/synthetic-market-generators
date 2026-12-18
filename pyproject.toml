@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mktgen"
+version = "0.1.0"
+description = "Market generators (diffusion model, signature-MMD neural SDE, GARCH, bootstraps) scored against a known true market"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "scikit-learn", "threadpoolctl", "matplotlib", "torch"]
+
+[project.optional-dependencies]
+test = ["pytest", "arch", "iisignature"]
+
+[tool.setuptools]
+packages = ["mktgen", "mktgen.generators"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
